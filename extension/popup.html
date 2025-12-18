@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      width: 300px;
+      padding: 16px;
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #0f0f1a;
+      color: #e0e0e0;
+    }
+    h1 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      color: #fff;
+    }
+    .status {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px;
+      background: #1a1a2e;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #f87171;
+    }
+    .dot.active { background: #4ade80; }
+    .info {
+      font-size: 12px;
+      color: #888;
+      line-height: 1.5;
+    }
+    .info code {
+      background: #2a2a3e;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'SF Mono', Monaco, monospace;
+    }
+    .shortcuts {
+      margin-top: 12px;
+      padding: 12px;
+      background: #1a1a2e;
+      border-radius: 8px;
+      font-size: 12px;
+    }
+    .shortcuts h2 {
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #888;
+    }
+    .shortcut {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    kbd {
+      background: #2a2a3e;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: 'SF Mono', Monaco, monospace;
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <h1>React Grab Global</h1>
+  
+  <div class="status">
+    <div class="dot" id="serverDot"></div>
+    <span id="serverStatus">Checking server...</span>
+  </div>
+  
+  <div class="info">
+    Server: <code>localhost:11567</code>
+  </div>
+  
+  <div class="shortcuts">
+    <h2>SHORTCUTS</h2>
+    <div class="shortcut">
+      <span>Select component</span>
+      <kbd>Cmd+C</kbd>
+    </div>
+    <div class="shortcut">
+      <span>Exit grab mode</span>
+      <kbd>Esc</kbd>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
